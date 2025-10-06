@@ -1,14 +1,13 @@
 import { } from 'react'
 import './App.css'
-import BuscadorDeCEP from './BuscadorDeCEP'
+import ConsultorDeCEP from './consultorDeCEP'
 
 function App() {
-
   return (
-     <>
-     <BuscadorDeCEP />
+    <>
+      <ConsultorDeCEP />
     </>
   )
 }
 
-export default App
+export default App;

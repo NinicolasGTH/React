@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-const BuscadorDeCEP = () => {
+const ConsultorDeCEP = () => {
     const [cep, setCep] = useState("");
     const [dados, setDados] = useState(null);
     const [erro, setErro] = useState("");
@@ -68,4 +68,4 @@ const BuscadorDeCEP = () => {
     )
 }
 
-export default BuscadorDeCEP;
+export default ConsultorDeCEP;
